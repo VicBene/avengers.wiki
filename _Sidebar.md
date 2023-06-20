@@ -1,5 +1,5 @@
 # [Home](Home)
 
-## Body
-
+## [About](About)
+## [Instalaciones](Instalaciones)
 ### Footer
